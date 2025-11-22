@@ -1,0 +1,38 @@
+body{
+    background-image: url(./sparkle\ bg.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#cake{
+    width: 400px;
+    height: 400px;
+    border-radius: 3%;
+     margin: 10px;
+      
+}
+.container{
+    display:flex;
+    justify-content: center;
+    margin-top: 80px;
+   
+}
+.invite{
+    background-color: rgba(212, 201, 211, 0.856);
+    text-align: center;
+    border-radius: 3%;
+    padding: 30px;
+   
+}
+h2{
+    color:rgb(162, 14, 130);
+    font-family:Comic sans MS;
+
+}
+h1{
+    color:rgb(162, 14, 130);
+    font-family: broadway;
+}
+.one{
+    color:rgb(124, 75, 14);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
